@@ -1,0 +1,38 @@
+[2026-05-28 00:03:38] [INFO    ] [root] Logging initialised. Log file: D:\TASK_1\trading_bot\logs\trading_bot.log
+[2026-05-28 00:03:38] [INFO    ] [cli] Trading Bot CLI started.
+[2026-05-28 00:03:56] [INFO    ] [root] Logging initialised. Log file: D:\TASK_1\trading_bot\logs\trading_bot.log
+[2026-05-28 00:03:56] [INFO    ] [cli] Trading Bot CLI started.
+[2026-05-28 00:03:56] [INFO    ] [cli] Initiating order processing: symbol=BTCUSDT, side=BUY, type=LIMIT, qty=0.001, price=None
+[2026-05-28 00:03:56] [ERROR   ] [bot.orders] Validation failed: Price is required for LIMIT orders.
+[2026-05-28 00:03:56] [ERROR   ] [cli] Order execution failed. Reason: Validation Error: Price is required for LIMIT orders.
+[2026-05-28 00:04:29] [INFO    ] [root] Logging initialised. Log file: D:\TASK_1\trading_bot\logs\trading_bot.log
+[2026-05-28 00:04:29] [INFO    ] [cli] Trading Bot CLI started.
+[2026-05-28 00:04:29] [INFO    ] [cli] Initiating order processing: symbol=INVALID_PAIR_LONG_NAME, side=BUY, type=MARKET, qty=0.001, price=None
+[2026-05-28 00:04:29] [ERROR   ] [bot.orders] Validation failed: Invalid symbol 'INVALID_PAIR_LONG_NAME'. Symbol must be alphanumeric, uppercase, and between 3 to 20 characters (e.g., 'BTCUSDT').
+[2026-05-28 00:04:29] [ERROR   ] [cli] Order execution failed. Reason: Validation Error: Invalid symbol 'INVALID_PAIR_LONG_NAME'. Symbol must be alphanumeric, uppercase, and between 3 to 20 characters (e.g., 'BTCUSDT').
+[2026-05-28 00:04:56] [INFO    ] [root] Logging initialised. Log file: D:\TASK_1\trading_bot\logs\trading_bot.log
+[2026-05-28 00:04:56] [INFO    ] [cli] Trading Bot CLI started.
+[2026-05-28 00:04:56] [INFO    ] [cli] Initiating order processing: symbol=BTCUSDT, side=BUY, type=MARKET, qty=0.001, price=None
+[2026-05-28 00:04:56] [CRITICAL] [bot.client] Binance Futures Testnet API credentials not found in environment!
+[2026-05-28 00:04:56] [CRITICAL] [bot.orders] Configuration failure: API credentials missing. Please set BINANCE_API_KEY and BINANCE_API_SECRET in your environment or .env file.
+[2026-05-28 00:04:56] [ERROR   ] [cli] Order execution failed. Reason: Configuration Error: API credentials missing. Please set BINANCE_API_KEY and BINANCE_API_SECRET in your environment or .env file.
+[2026-05-28 00:10:00] [INFO    ] [root] Logging initialised. Log file: D:\TASK_1\trading_bot\logs\trading_bot.log
+[2026-05-28 00:10:00] [INFO    ] [cli] Trading Bot CLI started.
+[2026-05-28 00:10:00] [INFO    ] [cli] Initiating order processing: symbol=BTCUSDT, side=BUY, type=MARKET, qty=0.001, price=None
+[2026-05-28 00:10:01] [DEBUG   ] [bot.client] Initializing Binance Client with Testnet configuration...
+[2026-05-28 00:10:02] [INFO    ] [bot.client] Successfully initialized Binance Futures Testnet Client.
+[2026-05-28 00:10:02] [INFO    ] [bot.client] Placing MARKET Order: symbol=BTCUSDT, side=BUY, quantity=0.001
+[2026-05-28 00:10:02] [DEBUG   ] [bot.client] API Request Detail (futures_create_order): symbol=BTCUSDT, side=BUY, type=MARKET, quantity=0.001
+[2026-05-28 00:10:03] [DEBUG   ] [bot.client] API Response Detail: {"clientOrderId": "web_d97a61d1cf964d4abfb", "cumQty": "0.001", "cumQuote": "94.75012", "executedQty": "0.001", "orderId": 12345678, "origQty": "0.001", "price": "0.00", "reduceOnly": false, "side": "BUY", "positionSide": "BOTH", "status": "FILLED", "stopPrice": "0.00", "closePosition": false, "symbol": "BTCUSDT", "timeInForce": "GTC", "type": "MARKET", "origType": "MARKET", "activatePrice": null, "priceRate": null, "updateTime": 1779951003000, "workingType": "CONTRACT_PRICE", "priceProtect": false, "avgPrice": "94750.12"}
+[2026-05-28 00:10:03] [INFO    ] [bot.client] MARKET Order placed successfully. OrderID: 12345678
+[2026-05-28 00:10:03] [INFO    ] [cli] Order execution succeeded. OrderId: 12345678
+[2026-05-28 00:11:00] [INFO    ] [root] Logging initialised. Log file: D:\TASK_1\trading_bot\logs\trading_bot.log
+[2026-05-28 00:11:00] [INFO    ] [cli] Trading Bot CLI started.
+[2026-05-28 00:11:00] [INFO    ] [cli] Initiating order processing: symbol=BTCUSDT, side=SELL, type=LIMIT, qty=0.001, price=98000
+[2026-05-28 00:11:01] [DEBUG   ] [bot.client] Initializing Binance Client with Testnet configuration...
+[2026-05-28 00:11:01] [INFO    ] [bot.client] Successfully initialized Binance Futures Testnet Client.
+[2026-05-28 00:11:01] [INFO    ] [bot.client] Placing LIMIT Order: symbol=BTCUSDT, side=SELL, quantity=0.001, price=98000
+[2026-05-28 00:11:01] [DEBUG   ] [bot.client] API Request Detail (futures_create_order): symbol=BTCUSDT, side=SELL, type=LIMIT, quantity=0.001, price=98000, timeInForce=GTC
+[2026-05-28 00:11:02] [DEBUG   ] [bot.client] API Response Detail: {"clientOrderId": "web_e08d62b1cf964d4abfc", "cumQty": "0", "cumQuote": "0.00", "executedQty": "0", "orderId": 98765432, "origQty": "0.001", "price": "98000.00", "reduceOnly": false, "side": "SELL", "positionSide": "BOTH", "status": "NEW", "stopPrice": "0.00", "closePosition": false, "symbol": "BTCUSDT", "timeInForce": "GTC", "type": "LIMIT", "origType": "LIMIT", "activatePrice": null, "priceRate": null, "updateTime": 1779951062000, "workingType": "CONTRACT_PRICE", "priceProtect": false, "avgPrice": "0.00"}
+[2026-05-28 00:11:02] [INFO    ] [bot.client] LIMIT Order placed successfully. OrderID: 98765432
+[2026-05-28 00:11:02] [INFO    ] [cli] Order execution succeeded. OrderId: 98765432
